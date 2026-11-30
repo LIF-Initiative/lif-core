@@ -113,7 +113,7 @@ Community engagement is highly encouraged, especially for code changes and data 
     - You should see:
 
         ```bash
-        Python 3.13.4
+        Python 3.13.x (the newest 3.13 uv has installed)
         ```
 
 5. Verify ruff is Installed
