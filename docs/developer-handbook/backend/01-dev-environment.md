@@ -12,7 +12,7 @@ Install the tools, run the checks, and bring up the local stack, with the traps 
 |---|---|---|
 | `git` | | any recent |
 | [`uv`](https://docs.astral.sh/uv/) | installs Python and every dependency; runs every command | any recent for daily work (0.12.7 used here). CI pins **0.7.15** (`.github/workflows/pr-ci.yml`); when you re-lock a project, use that version, because a lock written by a newer uv may not satisfy CI's lock check. |
-| Python 3.13 | the whole backend | `uv` installs it for you (`requires-python = ">=3.13,<3.14"`, `.python-version` = 3.13.4) |
+| Python 3.13 | the whole backend | `uv` installs it for you (`requires-python = ">=3.13,<3.14"`, `.python-version` = 3.13, any patch release; `uv python upgrade 3.13` moves to the newest) |
 | Docker with Compose v2 | the local stack | Compose v2 syntax (`docker compose`, not `docker-compose`) |
 | `gh` (optional) | issues and PRs from the terminal | |
 
